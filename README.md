@@ -100,4 +100,4 @@ The grading logic (correct answers, excluded questions handling) was developed b
 
 The source code is licensed under the MIT License. See [LICENSE](LICENSE).
 
-The data in `questions/` and `images/` is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), based on the 119th Japanese Medical Licensing Examination published by the Ministry of Health, Labour and Welfare of Japan. The dataset was curated by [Daichi Nagashima](https://github.com/iKora128) ([nmle-rta](https://github.com/iKora128/nmle-rta)) and further processed by [Naoto Iwase](https://naoto-iwase.github.io/) (this repository).
+The data in `questions/` and `images/` is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), based on the 119th Japanese Medical Licensing Examination published by the Ministry of Health, Labour and Welfare of Japan. The dataset was curated by [Daichi Nagashima](https://github.com/iKora128) ([nmle-rta](https://github.com/iKora128/nmle-rta)) and further processed by [Naoto Iwase](https://github.com/naoto-iwase) (this repository).
